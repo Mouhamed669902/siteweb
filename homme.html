@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Haska Paris - Collection Homme</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fdfdfb;
+      color: #1a1a1a;
+    }
+
+    header {
+      background-color: white;
+      padding: 1.5rem 1rem;
+      border-bottom: 1px solid #e5e5e5;
+      text-align: center;
+    }
+
+    header img {
+      width: 100px;
+      margin-bottom: 0.5rem;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      margin: 0 10px;
+      color: #c8a24d;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: 0;
+      color: #c8a24d;
+    }
+
+    p.slogan {
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    section#collection {
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    section#collection h2 {
+      font-size: 1.8rem;
+      color: #c8a24d;
+      margin-bottom: 1rem;
+    }
+
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      max-width: 1000px;
+      margin: 2rem auto 0;
+    }
+
+    .image-grid div {
+      text-align: center;
+    }
+
+    .image-grid img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.05);
+    }
+
+    .image-grid p {
+      margin: 0.5rem 0 0.3rem;
+      font-size: 1rem;
+    }
+
+    .btn {
+      padding: 0.6rem 1.2rem;
+      background-color: #c8a24d;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.9rem;
+      display: inline-block;
+      margin-top: 0.5rem;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #b68d3f;
+    }
+
+    footer {
+      background-color: #f3f3f3;
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: #777;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      nav {
+        font-size: 0.9rem;
+      }
+
+      .btn {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="Logo H.png" alt="Logo Haska Paris" />
+    <h1>Haska Paris</h1>
+    <p class="slogan">Élégance • Confort • Éthique</p>
+
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="homme.html">Homme</a>
+      <a href="femme.html">Femme</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- COLLECTION HOMME -->
+  <section id="collection">
+    <h2>Collection Homme</h2>
+    <p>Des pièces modernes, élégantes et confortables pensées pour les hommes d’aujourd’hui.</p>
+
+    <div class="image-grid">
+      <div>
+        <img src="homme1.jpg" alt="Costume bleu marine" />
+        <p><strong>Costume bleu marine</strong><br>Prix : 120€</p>
+        <a href="https://wa.me/225XXXXXXXXX?text=Bonjour%2C%20je%20souhaite%20commander%20le%20costume%20bleu%20marine%20à%20120€" class="btn">Commander sur WhatsApp</a>
+      </div>
+
+      <div>
+        <img src="homme2.jpg" alt="Chemise lin beige" />
+        <p><strong>Chemise en lin beige</strong><br>Prix : 45€</p>
+        <a href="https://wa.me/225XXXXXXXXX?text=Bonjour%2C%20je%20souhaite%20commander%20la%20chemise%20lin%20beige%20à%2045€" class="btn">Commander sur WhatsApp</a>
+      </div>
+
+      <div>
+        <img src="homme3.jpg" alt="T-shirt noir classique" />
+        <p><strong>T-shirt noir classique</strong><br>Prix : 30€</p>
+        <a href="https://wa.me/225XXXXXXXXX?text=Bonjour%2C%20je%20souhaite%20commander%20le%20t-shirt%20noir%20classique%20à%2030€" class="btn">Commander sur WhatsApp</a>
+      </div>
+
+      <div>
+        <img src="homme4.jpg" alt="Pantalon chino sable" />
+        <p><strong>Pantalon chino sable</strong><br>Prix : 55€</p>
+        <a href="https://wa.me/225XXXXXXXXX?text=Bonjour%2C%20je%20souhaite%20commander%20le%20pantalon%20chino%20sable%20à%2055€" class="btn">Commander sur WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Haska Paris • Tous droits réservés • Contact via WhatsApp
+  </footer>
+
+  <script>
+    console.log("Page Homme - Haska Paris");
+  </script>
+</body>
+</html>

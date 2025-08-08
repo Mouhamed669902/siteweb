@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Haska Paris</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fdfdfb;
+      color: #1a1a1a;
+    }
+
+    /* HEADER */
+    header {
+      background-color: white;
+      padding: 1.5rem 1rem;
+      border-bottom: 1px solid #e5e5e5;
+      text-align: center;
+    }
+
+    header img {
+      width: 100px;
+      margin-bottom: 0.5rem;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      margin: 0 10px;
+      color: #c8a24d;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: 0;
+      color: #c8a24d;
+    }
+
+    p.slogan {
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    /* SECTION INTRO */
+    section#welcome {
+      text-align: center;
+      padding: 3rem 1rem;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    section#welcome h2 {
+      font-size: 1.8rem;
+      color: #c8a24d;
+    }
+
+    .btn-group {
+      margin-top: 2rem;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 0.6rem 1.2rem;
+      background-color: #c8a24d;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.9rem;
+      transition: background-color 0.3s ease;
+      display: inline-block;
+      margin-top: 0.5rem;
+    }
+
+    .btn:hover {
+      background-color: #b68d3f;
+    }
+
+    /* GALERIE D'IMAGES AVEC PRIX */
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      margin-top: 3rem;
+      max-width: 1000px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .image-grid div {
+      text-align: center;
+    }
+
+    .image-grid img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.05);
+    }
+
+    .image-grid p {
+      margin: 0.5rem 0 0.3rem;
+      font-size: 1rem;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #f3f3f3;
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: #777;
+      margin-top: 3rem;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      nav {
+        font-size: 0.9rem;
+      }
+
+      .btn {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="Logo H.png" alt="Logo Haska Paris" />
+    <h1>Haska Paris</h1>
+    <p class="slogan">Élégance • Confort • Éthique</p>
+
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="homme.html">Homme</a>
+      <a href="femme.html">Femme</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- INTRO -->
+  <section id="welcome">
+    <h2>Bienvenue chez Haska Paris</h2>
+    <p>
+      Découvrez l'élégance et la sophistication avec Haska Paris, votre destination pour les habits de mode de qualité.
+      Nos collections sont conçues pour les personnes qui apprécient le style, le confort et la durabilité.
+    </p>
+    <p>
+      Que vous cherchiez des vêtements pour le quotidien, des tenues de soirée ou des accessoires,
+      Haska Paris vous propose une mode responsable qui met en valeur votre personnalité.
+    </p>
+
+    <div class="btn-group">
+      <a href="homme.html" class="btn">Collection Homme</a>
+      <a href="femme.html" class="btn">Collection Femme</a>
+    </div>
+
+    <!-- GALERIE AVEC PRIX ET COMMANDE -->
+    <div class="image-grid">
+      <div>
+        <img src="images.jpg" alt="Chemise blanche élégante" />
+        <p><strong>Chemise blanche élégante</strong><br>Prix : 49€</p>
+        <a href="https://wa.me/225XXXXXXXXX?text=Bonjour%20je%20souhaite%20commander%20la%20chemise%20blanche%20élégante%20à%2049€" class="btn">Commander sur WhatsApp</a>
+      </div>
+
+      <div>
+        <img src="images (2).jpg" alt="Robe noire satinée" />
+        <p><strong>Robe noire satinée</strong><br>Prix : 69€</p>
+        <a href="https://wa.me/225XXXXXXXXX?text=Bonjour%20je%20souhaite%20commander%20la%20robe%20noire%20satinée%20à%2069€" class="btn">Commander sur WhatsApp</a>
+      </div>
+
+      <div>
+        <img src="images (1).jpg" alt="T-shirt beige unisexe" />
+        <p><strong>T-shirt beige unisexe</strong><br>Prix : 35€</p>
+        <a href="https://wa.me/225XXXXXXXXX?text=Bonjour%20je%20souhaite%20commander%20le%20t-shirt%20beige%20unisexe%20à%2035€" class="btn">Commander sur WhatsApp</a>
+      </div>
+
+      <div>
+        <img src="images (3).jpg" alt="Tenue élégante" />
+        <p><strong>Tenue élégante</strong><br>Prix : 85€</p>
+        <a href="https://wa.me/225XXXXXXXXX?text=Bonjour%20je%20souhaite%20commander%20la%20tenue%20élégante%20à%2085€" class="btn">Commander sur WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Haska Paris • Tous droits réservés • Contact via WhatsApp
+  </footer>
+
+  <script>
+    console.log("Bienvenue sur Haska Paris !");
+  </script>
+</body>
+</html>
