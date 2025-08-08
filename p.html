@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RamaShop — Gourdes & Vêtements</title>
+  <meta name="description" content="RamaShop — Des gourdes stylées et des vêtements homme & femme pour allier tendance et praticité au quotidien." />
+  <style>
+    :root{--accent:#1f8f8b;--dark:#111827;--muted:#6b7280;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#f7fafc;color:var(--dark);line-height:1.4}
+    header{background:linear-gradient(90deg,#ffffff, #f0fdfa);border-bottom:1px solid #e6eef0}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#3fb0a6);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav{margin-left:auto}
+    nav a{margin-left:18px;text-decoration:none;color:var(--dark);font-weight:600}
+
+    .hero{display:flex;gap:30px;align-items:center;padding:40px 0}
+    .hero-left{flex:1}
+    .hero h1{font-size:28px;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .cta{display:inline-block;background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    .hero-right{flex:1;display:flex;justify-content:center}
+    .hero-card{width:260px;height:260px;border-radius:16px;background:linear-gradient(180deg,#ffffff,#ecfeff);box-shadow:0 10px 30px rgba(31,143,139,0.12);display:flex;flex-direction:column;align-items:center;justify-content:center}
+    .hero-card img{max-width:80%;height:auto}
+
+    .section-title{display:flex;align-items:center;justify-content:space-between;margin:28px 0 12px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+
+    .card{background:var(--card);border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(15,23,42,0.06);display:flex;flex-direction:column}
+    .card img{width:100%;border-radius:8px;object-fit:cover;height:170px}
+    .card h3{margin:10px 0 6px;font-size:16px}
+    .price{font-weight:800}
+    .muted{color:var(--muted);font-size:13px}
+    .actions{margin-top:auto;display:flex;gap:8px}
+    .btn{flex:1;padding:10px;border-radius:10px;text-align:center;text-decoration:none;font-weight:700}
+    .btn-secondary{background:#f3f4f6;border:1px solid #e6eef0;color:var(--dark)}
+    .btn-primary{background:var(--accent);color:white}
+
+    footer{padding:28px 0;color:var(--muted);border-top:1px solid #e6eef0;margin-top:40px}
+
+    /* responsive */
+    @media(max-width:800px){
+      .hero{flex-direction:column}
+      nav{margin-top:12px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center;">
+      <div class="brand">
+        <div class="logo">RS</div>
+        <div>
+          <div style="font-weight:800">RamaShop</div>
+          <div style="font-size:13px;color:var(--muted)">Gourdes & Vêtements</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#gourdes">Gourdes</a>
+        <a href="#vetements">Vêtements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Des gourdes stylées et des vêtements homme & femme</h1>
+        <p>Alliez tendance et praticité au quotidien. Produits choisis avec soin pour durer et vous accompagner partout.</p>
+        <a class="cta" href="#vetements">Voir la collection</a>
+      </div>
+      <div class="hero-right">
+        <div class="hero-card">
+          <!-- Remplacez par une vraie image de produit -->
+          <img src="https://via.placeholder.com/180x180.png?text=Gourde" alt="Gourde RamaShop">
+          <div style="margin-top:8px;font-weight:700">Gourde – 18 000 F</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gourdes">
+      <div class="section-title">
+        <h2>Gourdes</h2>
+        <div class="muted">Designs modernes et matériaux durables</div>
+      </div>
+      <div class="grid">
+        <!-- Exemple de produit -->
+        <div class="card">
+          <img src="https://via.placeholder.com/400x300.png?text=Gourde+500ml" alt="Gourde 500ml">
+          <h3>Gourde 500ml - Mate</h3>
+          <div class="muted">Bouteille isolante, conserve la fraîcheur</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px">
+            <div class="price">18 000 F</div>
+            <div class="muted">En stock</div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-secondary" href="#" onclick="shareProduct(event,'Gourde 500ml - Mate','18000')">Partager</a>
+            <a class="btn btn-primary" href="#" onclick="orderWhatsApp(event,'Gourde 500ml - Mate','18000')">Commander</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://via.placeholder.com/400x300.png?text=Gourde+750ml" alt="Gourde 750ml">
+          <h3>Gourde 750ml - Sport</h3>
+          <div class="muted">Avec bouchon sport, idéal pour le sport</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px">
+            <div class="price">22 000 F</div>
+            <div class="muted">En stock</div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-secondary" href="#" onclick="shareProduct(event,'Gourde 750ml - Sport','22000')">Partager</a>
+            <a class="btn btn-primary" href="#" onclick="orderWhatsApp(event,'Gourde 750ml - Sport','22000')">Commander</a>
+          </div>
+        </div>
+
+        <!-- Ajoute d'autres gourdes si besoin -->
+      </div>
+    </section>
+
+    <section id="vetements" style="margin-top:28px">
+      <div class="section-title">
+        <h2>Vêtements</h2>
+        <div class="muted">Collections homme & femme — T-shirts, pulls, et plus</div>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <img src="https://via.placeholder.com/400x300.png?text=T-shirt+Homme" alt="T-shirt homme">
+          <h3>T-shirt Homme - Classic</h3>
+          <div class="muted">Coton bio, coupe droite</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px">
+            <div class="price">12 000 F</div>
+            <div class="muted">Tailles S-XL</div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-secondary" href="#" onclick="shareProduct(event,'T-shirt Homme - Classic','12000')">Partager</a>
+            <a class="btn btn-primary" href="#" onclick="orderWhatsApp(event,'T-shirt Homme - Classic','12000')">Commander</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://via.placeholder.com/400x300.png?text=Pull+Femme" alt="Pull femme">
+          <h3>Pull Femme - Doux</h3>
+          <div class="muted">Matière douce, coupe moderne</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px">
+            <div class="price">25 000 F</div>
+            <div class="muted">Tailles S-L</div>
+          </div>
+          <div class="actions">
+            <a class="btn btn-secondary" href="#" onclick="shareProduct(event,'Pull Femme - Doux','25000')">Partager</a>
+            <a class="btn btn-primary" href="#" onclick="orderWhatsApp(event,'Pull Femme - Doux','25000')">Commander</a>
+          </div>
+        </div>
+
+        <!-- Ajoute d'autres vêtements si besoin -->
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:30px">
+      <div class="section-title">
+        <h2>Contact & Commandes</h2>
+        <div class="muted">Commande via WhatsApp — rapide et simple</div>
+      </div>
+      <div style="display:flex;gap:20px;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px;background:white;border-radius:12px;padding:16px;box-shadow:0 8px 20px rgba(15,23,42,0.05)">
+          <h3>Commander par WhatsApp</h3>
+          <p class="muted">Clique sur "Commander" sur le produit ou utilise le bouton ci-dessous.</p>
+          <a class="cta" href="#" onclick="openWhatsAppMain(event)">Nous envoyer un message</a>
+        </div>
+
+        <div style="flex:1;min-width:260px;background:white;border-radius:12px;padding:16px;box-shadow:0 8px 20px rgba(15,23,42,0.05)">
+          <h3>Infos</h3>
+          <p class="muted">Téléphone (WhatsApp) : <strong id="phoneDisplay">+225 07 XX XX XX</strong></p>
+          <p class="muted">Livraison disponible dans tout le pays. Paiement à la livraison ou mobile money.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div>© <strong>RamaShop</strong> — Gourdes & Vêtements</div>
+        <div class="muted">Conçu pour vendre via WhatsApp — Remplacez le numéro dans le code par le vôtre.</div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // MODIFIEZ CE NUMÉRO AVANT MISE EN LIGNE
+    const WHATSAPP_NUMBER = '+22507XXXXXXXX'; // ex: +2250701010101 (remplacez par votre numéro WhatsApp)
+
+    function orderWhatsApp(e, title, price){
+      e.preventDefault();
+      const message = `Bonjour, je souhaite commander:\n- Produit: ${title}\n- Prix: ${price} FCFA\n- Taille / Couleur: \n- Adresse de livraison: `;
+      const url = buildWhatsAppUrl(WHATSAPP_NUMBER, message);
+      window.open(url, '_blank');
+    }
+
+    function shareProduct(e, title, price){
+      e.preventDefault();
+      const message = `Regarde ce produit: ${title} — ${price} FCFA. Commande chez RamaShop!`;
+      const url = buildWhatsAppUrl(WHATSAPP_NUMBER, message);
+      window.open(url, '_blank');
+    }
+
+    function openWhatsAppMain(e){
+      e.preventDefault();
+      const message = `Bonjour, je voudrais des informations sur vos produits.`;
+      const url = buildWhatsAppUrl(WHATSAPP_NUMBER, message);
+      window.open(url, '_blank');
+    }
+
+    function buildWhatsAppUrl(number, text){
+      const phone = number.replace(/[^+0-9]/g, '');
+      const encoded = encodeURIComponent(text);
+      // WhatsApp link that works on web and mobile
+      return `https://wa.me/${phone.replace('+','')}/?text=${encoded}`;
+    }
+
+    // Affiche le numéro lisible dans la page
+    document.getElementById('phoneDisplay').textContent = WHATSAPP_NUMBER;
+  </script>
+</body>
+</html>
